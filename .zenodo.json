@@ -1,0 +1,12 @@
+{
+  "title": "The SDLC Delivery Map",
+  "upload_type": "publication",
+  "publication_type": "other",
+  "description": "Follow one fictional software feature from its business objective to a running production revision and the next product decision. An interactive swimlane opens practical lessons on delivery activities, roles, environments, evidence and recovery. Live site: https://vishalkhondre.github.io/sdlc-delivery-map/",
+  "creators": [{"name": "Khondre, Vishal"}],
+  "license": "cc-by-4.0",
+  "keywords": ["SDLC", "software delivery", "release management", "DevOps"],
+  "related_identifiers": [
+    {"identifier": "https://vishalkhondre.github.io/sdlc-delivery-map/", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}

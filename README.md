@@ -56,3 +56,16 @@ For a reviewed edition, pass its matching release tag in place of `--preview`. T
 ## Credits and license
 
 The site's static documentation design, agent roles, review discipline, Pages workflows and tagged snapshot mechanism adapt Vishal Khondre’s [AI SDLC Map](https://github.com/vishalkhondre/ai-sdlc-map/tree/60e0864f54b727eb582332ce1a4932ad89378266). The SDLC Delivery Map presents its own fictional feature and delivery lessons. The original educational material uses CC BY 4.0 and the tooling uses MIT. See [LICENSE](LICENSE).
+
+## Cite
+
+<p align="center">
+V. Khondre, <em>The SDLC Delivery Map</em>, 2026.<br><br>
+<img src="https://visitor-badge.laobi.icu/badge?page_id=vishalkhondre.github.io.sdlc-delivery-map&left_text=visitors&left_color=%2371717A&right_color=%233F3F46" alt="Visitor count">
+<a href="https://vishalkhondre.github.io/sdlc-delivery-map/"><img src="https://img.shields.io/badge/site-live-4C66E6" alt="Site: live"></a>
+<img src="https://img.shields.io/badge/topic-software%20delivery-4C66E6" alt="Topic: software delivery">
+<img src="https://img.shields.io/badge/edition-1.1.0-2B3A99" alt="Edition 1.1.0">
+<a href="https://creativecommons.org/licenses/by/4.0/"><img src="https://img.shields.io/badge/content-CC%20BY%204.0-0B4F63" alt="Content: CC BY 4.0"></a>
+<a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/code-MIT-0B4F63" alt="Code: MIT"></a>
+<br><sub>© 2026 Vishal Khondre. Content CC BY 4.0, code MIT. GitHub's "Cite this repository" button reads <code>CITATION.cff</code>.</sub>
+</p>
