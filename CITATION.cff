@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this map, please cite it as below."
+type: dataset
+title: "The SDLC Delivery Map"
+authors:
+  - family-names: Khondre
+    given-names: Vishal
+url: "https://vishalkhondre.github.io/sdlc-delivery-map/"
+repository-code: "https://github.com/vishalkhondre/sdlc-delivery-map"
+license: CC-BY-4.0
+keywords:
+  - SDLC
+  - software delivery
+  - release management
+  - DevOps
+abstract: >-
+  Follow one fictional software feature from its business objective to a running production
+  revision and the next product decision. An interactive swimlane opens practical lessons on
+  delivery activities, roles, environments, evidence and recovery.
